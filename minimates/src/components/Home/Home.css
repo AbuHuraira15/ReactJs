@@ -1,0 +1,10 @@
+/* ONE RULE TO CENTER ALL SECTION PARAGRAPHS */
+.hero p,
+.popular-section p:not(.card p),
+.how-it-works-section p:not(.step p),
+.static-data p:not(.static-card p) {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  margin-bottom: 25px;
+}

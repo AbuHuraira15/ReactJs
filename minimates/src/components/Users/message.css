@@ -1,0 +1,69 @@
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--message-bg);
+  border: 2px solid var(--message-border);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  animation: slideDown 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  max-width: 450px;
+  position: relative;
+}
+
+.message-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.message-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.message-title {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--message-color);
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+.message-text {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.message-close {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #94a3b8;
+  padding: 4px;
+  border-radius: 6px;
+  margin-left: 8px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.message-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+  color: #475569;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

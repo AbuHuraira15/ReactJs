@@ -1,0 +1,26 @@
+.messages-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  max-width: 450px;
+  pointer-events: none;
+}
+
+.messages-container > * {
+  pointer-events: auto;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .messages-container {
+    top: 16px;
+    right: 16px;
+    left: 16px;
+    max-width: none;
+  }
+  
+  .message {
+    max-width: none;
+  }
+}

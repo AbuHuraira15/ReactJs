@@ -1,0 +1,185 @@
+/* Why Choose Minimates Section (hero4) */
+.static-data {
+  padding: 120px 0;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.static-data::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.05) 0%, transparent 70%);
+}
+
+.static-data .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.static-data h1 {
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.static-data > p {
+  text-align: center;
+  font-size: 1.25rem;
+  color: #475569;
+  max-width: 600px;
+  margin: 0 auto 5rem;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+.static-data-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.static-card {
+  background: white;
+  padding: 3rem 2.5rem;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.static-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #10b981, #059669, #10b981);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.static-card:hover::before {
+  transform: scaleX(1);
+}
+
+.static-card:hover {
+  transform: translateY(-15px) rotateX(5deg);
+  box-shadow: 
+    0 30px 70px rgba(0, 0, 0, 0.15),
+    0 10px 30px rgba(16, 185, 129, 0.2);
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.static-card-icon {
+  font-size: 4rem;
+  margin-bottom: 1.75rem;
+  display: block;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.1));
+  transition: all 0.3s ease;
+}
+
+.static-card:hover .static-card-icon {
+  transform: scale(1.15) rotate(360deg);
+  filter: drop-shadow(0 12px 24px rgba(16, 185, 129, 0.3));
+}
+
+.static-card h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1.25rem;
+  line-height: 1.3;
+}
+
+.static-card p {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .static-data-cards {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .static-data {
+    padding: 80px 0;
+  }
+  
+  .static-data-cards {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+    margin: 0 auto;
+    gap: 2rem;
+  }
+  
+  .static-card {
+    padding: 2.5rem 2rem;
+  }
+  
+  .static-card-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .static-data {
+    padding: 60px 0;
+  }
+  
+  .static-data h1 {
+    font-size: 2rem;
+  }
+  
+  .static-card h2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* Animations */
+@keyframes floatIn {
+  0% {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.static-data-cards .static-card {
+  animation: floatIn 0.8s ease-out both;
+}
+
+.static-data-cards .static-card:nth-child(1) { animation-delay: 0.2s; }
+.static-data-cards .static-card:nth-child(2) { animation-delay: 0.4s; }
+.static-data-cards .static-card:nth-child(3) { animation-delay: 0.6s; }
+
+.static-data h1,
+.static-data > p {
+  animation: floatIn 0.8s ease-out;
+}
